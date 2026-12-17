@@ -1,0 +1,4 @@
+refined False full cost 231.92462043373607 normalized advection (-2.001947744334219e-06-1.1486460779792156e-05j)
+boundary discrepancy 1.2600041660424176e-15 boundary norm ratio 351.10853527807205
+refined True full cost 231.91085744130086 normalized advection (-2.0015309870415216e-06-1.148626090366925e-05j)
+boundary discrepancy 9.257619632805815e-16 boundary norm ratio 351.1085352780722

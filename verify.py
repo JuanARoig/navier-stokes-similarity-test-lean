@@ -11,7 +11,9 @@ PACKAGE = "SimilarityObstruction"
 AB = "ad53419de079eb8f95f60313473374624a348546"
 MATHLIB = "0df444a360eaa60ab8c11dca51a86af692955474"
 PERMITTED = {"propext", "Classical.choice", "Quot.sound"}
-KEY = {"raw_period_floor", "no_exact_zone", "cell_correction_floor", "reject_small_correction"}
+KEY = {"raw_period_floor", "no_exact_zone", "cell_correction_floor", "reject_small_correction",
+       "cross_zonal6", "cross_zonal10", "zonal_range", "zonal_projection",
+       "orbit_momentum", "pair_necessary_cost", "companion_floor"}
 
 
 def capture(*args):
@@ -87,7 +89,7 @@ def main():
     check_dependencies()
     modules, names = import_order()
     capture("lake", "env", "lean", "-DwarningAsError=true", "Tests.lean")
-    print("Examples passed for the explicit field and an arbitrary shell match.")
+    print("Examples passed for both region tests, the zonal obstruction and the orbit formula.")
     check_reports(names)
     with tempfile.TemporaryDirectory() as tmp:
         order = Path(tmp) / "imports.txt"

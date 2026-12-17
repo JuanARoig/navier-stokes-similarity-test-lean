@@ -19,3 +19,10 @@ Apache license here covers the original files in this repository.
 It grants no rights in separately obtained dependencies.
 
 No affiliation or endorsement by the referenced authors is implied.
+
+The angular study added in version 0.2.0 includes our Lean proofs,
+Python scripts, fitted coefficients and numerical logs. The paper's
+symmetries and reported period motivated the experiment. The fits
+were computed separately. The proof modules also import smooth
+cutoff results from the external Lean development named above.
+NumPy is a separate dependency of the optional numerical scripts.

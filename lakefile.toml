@@ -1,0 +1,12 @@
+name = "navier_stokes_similarity_test"
+version = "0.1.0"
+defaultTargets = ["SimilarityObstruction"]
+
+[[require]]
+name = "breakdown"
+git = "https://github.com/tristanbuckmaster/navier-stokes.git"
+rev = "ad53419de079eb8f95f60313473374624a348546"
+subDir = "lean"
+
+[[lean_lib]]
+name = "SimilarityObstruction"

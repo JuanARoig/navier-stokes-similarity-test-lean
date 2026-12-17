@@ -1,0 +1,21 @@
+An order-19 Navier–Stokes similarity test in Lean
+Apache License, Version 2.0
+
+This repository contains an independent trial field, estimates, Lean
+proofs and verification tools developed with assistance from OpenAI
+Codex. The analytic trial is our choice. No coefficients or numerical
+certificate from Alpöge and Buckmaster are included here.
+
+The proofs depend on the separate Lean development accompanying
+"Finite-time blow-up for the Navier–Stokes equations" by Levent Alpöge
+and Tristan Buckmaster, revision ad53419de079eb8f95f60313473374624a348546.
+https://github.com/tristanbuckmaster/navier-stokes
+
+Imports include their Cartesian similarity operator, pressure integration
+by parts, normalized period integral and cell certificate predicates.
+Lake resolves that project and Mathlib as external dependencies.
+This distribution contains no checkout of either dependency. The
+Apache license here covers the original files in this repository.
+It grants no rights in separately obtained dependencies.
+
+No affiliation or endorsement by the referenced authors is implied.

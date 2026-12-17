@@ -1,0 +1,8 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checked 10 Git dependencies. Breakdown ad53419de079eb8f95f60313473374624a348546, Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Examples passed for the explicit field and an arbitrary shell match.
+Checked 171 local theorem reports. Axioms used: Classical.choice, Quot.sound, propext.
+Excluded by Lean replay (unsafe or partial): Breakdown.CellCert.Reduction.orthoFamily._unsafe_rec
+43 modules. Replaying 8913 declarations beyond Mathlib. Excluded 1. Identical repeats 2.
+Kernel replay passed. Found all 8913 declarations.
+Verification passed. No numerical certificate was checked.

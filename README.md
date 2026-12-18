@@ -1,8 +1,16 @@
 # Angular transfer and residual tests for Navier–Stokes similarity profiles
 
-This Lean 4 project studies explicit trials for the unforced three-dimensional similarity equations. It gives two tests with different hypotheses. **The general existence and blow-up questions remain open in this project.**
+This Lean 4 project studies explicit trials for the unforced three-dimensional similarity equations. **The general existence and blow-up questions remain open in this project.**
 
 [Angular study](PAIRS.md) · [Lean range theorem](SimilarityObstruction/ZonalRange.lean) · [Prior work](PRIOR_ART.md#angular-interactions-and-radial-range) · [Verification log](verification.log) · [Apache 2.0](LICENSE)
+
+## Shell rigidity and a necessary certificate bound
+
+Can an arbitrarily strong steady flow cancel the momentum error of a single standing wave? [The shell theorem](audit/SteadyBackground.lean) rules out exact cancellation for the degree-19 angular field below, with any smooth stationary background and any regular sign-reversing radial envelope nonzero somewhere on the shell. This extends the class of fields while giving a qualitative conclusion.
+
+For approximate profiles, [a separate theorem](audit/CellTest.lean) proves that a valid cell system must have one parameter where **all** admissible weak residual tests meet an explicit bound. To reject a family by this test, every parameter must fail at least one test. The verification covers the implication. Applying it still requires certified integral bounds.
+
+[Theorems and separate verification commands](audit/README.md) · [Shell replay](audit/steady.log) · [Certificate test replay](audit/moving.log) · [Earlier results in the literature](PRIOR_ART.md#shell-rigidity-and-the-common-parameter-test)
 
 ## Angular transfer on a shell
 
@@ -91,6 +99,8 @@ Consequently any such instance would need $\int\|C\|^2>(0.00223)^2$. This says n
 A separate [circle calculation](SimilarityObstruction/Meridian.lean) proves a pointwise obstruction. The full-volume proof above does not rely on inferring volume from a circle.
 
 ## Reproduce
+
+For the shell rigidity and common-parameter proofs use the [separate audit instructions](audit/README.md#reproduce). The commands below cover the angular transfer and pressure-independent tests in the root library.
 
 Install [Elan](https://github.com/leanprover/elan), Git and Python 3.10 or later. From the repository root run
 

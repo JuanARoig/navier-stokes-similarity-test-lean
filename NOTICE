@@ -26,3 +26,11 @@ symmetries and reported period motivated the experiment. The fits
 were computed separately. The proof modules also import smooth
 cutoff results from the external Lean development named above.
 NumPy is a separate dependency of the optional numerical scripts.
+
+Version 0.3.0 adds two independent verification suites under audit/.
+They use additional results of the same Alpöge and Buckmaster project,
+including the held solution, adjoint estimates and cell reduction.
+The proof in audit/HeldPoint.lean follows the dependencies in
+Breakdown.Cert.ExtendedAssembly to expose an intermediate parameter
+from Breakdown.Cert.ExtendedMain. The linked proof libraries remain
+external dependencies. The replay logs include their declaration names.
